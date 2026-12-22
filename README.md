@@ -150,7 +150,3 @@ Some tests or features may require model files, a GPU, sample documents, environ
 - Do not commit `.env` files, API keys, credentials, model weights, private documents, or generated OCR output.
 - Treat uploaded documents and extracted text as sensitive data; configure storage and access controls for your use case.
 - Keep the local development API on a trusted network unless it has been secured for deployment.
-
-## License and attribution
-
-See [`LICENSE`](LICENSE) for the license terms. This repository is a derivative of [RootAggarwal/OCR](https://github.com/RootAggarwal/OCR); consult and preserve the original project's attribution and license requirements when using or redistributing its work.
